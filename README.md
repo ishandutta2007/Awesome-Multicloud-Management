@@ -67,28 +67,28 @@ The global multi-cloud management market is estimated at **$14.2B–$19.8B in 20
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[HashiCorp Terraform](https://github.com/hashicorp/terraform)** [![GitHub stars](https://img.shields.io/github/stars/hashicorp/terraform?style=social&color=white)](https://github.com/hashicorp/terraform/stargazers)  
+- **[HashiCorp Terraform](https://github.com/hashicorp/terraform)** [![GitHub_Stars](https://img.shields.io/github/stars/hashicorp/terraform?style=social&color=white)](https://github.com/hashicorp/terraform/stargazers)  
   **Infrastructure as Code tool**—define infrastructure in human-readable configuration files, version, reuse, and share. **Multi-cloud deployment**: same workflow across multiple providers, handling cross-cloud dependencies; simplifies management and orchestration for large-scale multicloud infrastructures. **Best for**: teams wanting the mature, widely-adopted IaC standard for provisioning across clouds, data centers, and services.
 
-- **[OpenTofu](https://github.com/opentofu/opentofu)** [![GitHub stars](https://img.shields.io/github/stars/opentofu/opentofu?style=social&color=white)](https://github.com/opentofu/opentofu/stargazers)  
+- **[OpenTofu](https://github.com/opentofu/opentofu)** [![GitHub_Stars](https://img.shields.io/github/stars/opentofu/opentofu?style=social&color=white)](https://github.com/opentofu/opentofu/stargazers)  
   **Open-source Terraform fork** (CNCF / Linux Foundation)—drop-in compatible with Terraform configurations and providers without HashiCorp's BSL licensing terms. **Best for**: teams wanting open-source IaC with community-driven governance.
 
-- **[Pulumi](https://github.com/pulumi/pulumi)** [![GitHub stars](https://img.shields.io/github/stars/pulumi/pulumi?style=social&color=white)](https://github.com/pulumi/pulumi/stargazers)  
+- **[Pulumi](https://github.com/pulumi/pulumi)** [![GitHub_Stars](https://img.shields.io/github/stars/pulumi/pulumi?style=social&color=white)](https://github.com/pulumi/pulumi/stargazers)  
   **Infrastructure as Code in general-purpose languages**—define and manage multicloud infrastructure using TypeScript, Python, Go, C#, Java, or YAML with full IDE support and testing. **Best for**: software-engineering teams wanting real programming languages for cloud provisioning.
 
-- **[Meshery](https://github.com/meshery/meshery)** [![GitHub stars](https://img.shields.io/github/stars/meshery/meshery?style=social&color=white)](https://github.com/meshery/meshery/stargazers)  
+- **[Meshery](https://github.com/meshery/meshery)** [![GitHub_Stars](https://img.shields.io/github/stars/meshery/meshery?style=social&color=white)](https://github.com/meshery/meshery/stargazers)  
   **Cloud native management plane** (CNCF)—visualizes and manages Kubernetes, service meshes, and multicloud infrastructure across AWS, Azure, GCP, and on-prem. **Best for**: platform teams wanting collaborative visual topology and lifecycle management.
 
-- **[Crossplane](https://github.com/crossplane/crossplane)** [![GitHub stars](https://img.shields.io/github/stars/crossplane/crossplane?style=social&color=white)](https://github.com/crossplane/crossplane/stargazers)  
+- **[Crossplane](https://github.com/crossplane/crossplane)** [![GitHub_Stars](https://img.shields.io/github/stars/crossplane/crossplane?style=social&color=white)](https://github.com/crossplane/crossplane/stargazers)  
   **Open-source Kubernetes add-on** (CNCF project) that turns Kubernetes into a **universal control plane** for cloud infrastructure—databases, buckets, networks—using Kubernetes-style YAML and APIs with continuous reconciliation and self-service Compositions. **Best for**: teams already treating Kubernetes as their natural control plane wanting self-service infrastructure with continuous drift correction.
 
-- **[Terragrunt](https://github.com/gruntwork-io/terragrunt)** [![GitHub stars](https://img.shields.io/github/stars/gruntwork-io/terragrunt?style=social&color=white)](https://github.com/gruntwork-io/terragrunt/stargazers)  
+- **[Terragrunt](https://github.com/gruntwork-io/terragrunt)** [![GitHub_Stars](https://img.shields.io/github/stars/gruntwork-io/terragrunt?style=social&color=white)](https://github.com/gruntwork-io/terragrunt/stargazers)  
   **Thin wrapper for Terraform/OpenTofu**—provides extra tools for keeping configurations DRY, managing remote state, and orchestrating multi-module/multi-account deployments. **Best for**: teams managing complex multi-environment IaC repositories.
 
-- **[Cloud Custodian](https://github.com/cloud-custodian/cloud-custodian)** [![GitHub stars](https://img.shields.io/github/stars/cloud-custodian/cloud-custodian?style=social&color=white)](https://github.com/cloud-custodian/cloud-custodian/stargazers)  
+- **[Cloud Custodian](https://github.com/cloud-custodian/cloud-custodian)** [![GitHub_Stars](https://img.shields.io/github/stars/cloud-custodian/cloud-custodian?style=social&color=white)](https://github.com/cloud-custodian/cloud-custodian/stargazers)  
   **Rules engine for cloud security, cost optimization, and governance** (CNCF)—uses YAML policies to enforce compliance, tag hygiene, and automated resource cleanup across AWS, Azure, and GCP. **Best for**: FinOps and cloud governance teams automating policy enforcement.
 
-- **[Kubecost (OpenCost / Cost Analyzer)](https://github.com/kubecost/cost-analyzer-helm-chart)** [![GitHub stars](https://img.shields.io/github/stars/kubecost/cost-analyzer-helm-chart?style=social&color=white)](https://github.com/kubecost/cost-analyzer-helm-chart/stargazers)  
+- **[Kubecost (OpenCost / Cost Analyzer)](https://github.com/kubecost/cost-analyzer-helm-chart)** [![GitHub_Stars](https://img.shields.io/github/stars/kubecost/cost-analyzer-helm-chart?style=social&color=white)](https://github.com/kubecost/cost-analyzer-helm-chart/stargazers)  
   **Kubernetes & multicloud cost monitoring**—provides real-time cost visibility, allocation, and optimization recommendations across AWS, Azure, GCP, and on-prem clusters. **Best for**: teams running Kubernetes workloads across multiple clouds needing granular FinOps visibility.
 
 
